@@ -1,0 +1,10 @@
+{
+  "shards": [
+    "shard-000000.bin"
+  ],
+  "shard_tokens": [
+    20578
+  ],
+  "seq_length": 0,
+  "dtype": "int32"
+}
